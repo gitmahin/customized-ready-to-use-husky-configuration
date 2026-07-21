@@ -42,6 +42,12 @@ npx husky init
 echo 'npx --no -- commitlint --edit "$1"' > .husky/commit-msg
 ```
 
+.husky/pre-commit
+```bash
+pnpm format
+git add -A .
+```
+
 ---
 
 ## Commitizen Setup
