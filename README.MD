@@ -12,22 +12,22 @@ Copy and run the command for your package manager:
 
 **pnpm**
 ```bash
-pnpm add -D @commitlint/cli @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
+pnpm add -D @commitlint/cli git-cz @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
 ```
 
 **npm**
 ```bash
-npm install -D @commitlint/cli @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
+npm install -D @commitlint/cli git-cz @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
 ```
 
 **yarn**
 ```bash
-yarn add -D @commitlint/cli @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
+yarn add -D @commitlint/cli git-cz @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
 ```
 
 **bun**
 ```bash
-bun add -d @commitlint/cli @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
+bun add -d @commitlint/cli git-cz @commitlint/config-conventional @commitlint/types @commitlint/cz-commitlint @commitlint/prompt-cli commitlint-plugin-tense conventional-changelog-conventionalcommits husky inquirer
 ```
 
 ---
